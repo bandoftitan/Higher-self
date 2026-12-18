@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10151d">
+
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Higher Self">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.svg">
+
+<title>THE HIGHER SELF | Personal Evolution System</title>
+<style>
+:root{--bg:#0d1219;--panel:#151d28;--panel2:#1a2532;--line:#2b3949;--text:#edf3f8;--muted:#9aabba;--accent:#70d6c3;--accent2:#8daeff;--gold:#e6c27a;--red:#ef8f91;--shadow:0 16px 40px #0005}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0%,#1b3440 0,transparent 28%),radial-gradient(circle at 0% 50%,#1a2636 0,transparent 25%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}
+button,input,textarea,select{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{background:#101720eF;border-left:1px solid var(--line);padding:24px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+.brand{padding:10px 12px 24px;border-bottom:1px solid var(--line);margin-bottom:20px}.brand .eyebrow{font-size:10px;letter-spacing:3px;color:var(--accent);direction:ltr;text-align:right}.brand h1{font-size:22px;letter-spacing:1px;margin:6px 0 0;direction:ltr;text-align:right}.brand p{font-size:11px;color:var(--muted);margin:2px 0}
+.nav-label{color:#718394;font-size:10px;padding:12px 12px 5px}.nav button{width:100%;border:0;background:transparent;color:#aebdca;text-align:right;padding:11px 13px;border-radius:10px;margin:2px 0;display:flex;align-items:center;gap:12px;font-size:13px}.nav button:hover,.nav button.active{background:#223343;color:var(--accent)}.nav .ico{width:22px;text-align:center;font-size:16px}
+.side-note{margin-top:24px;padding:14px;border:1px solid var(--line);border-radius:13px;color:var(--muted);font-size:11px;background:#ffffff05}.side-note b{color:var(--gold);display:block;margin-bottom:4px}
+main{padding:30px;max-width:1450px;width:100%;margin:auto}.topbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:25px}.date{font-size:12px;color:var(--muted)}.top-actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:9px 14px;border-radius:9px;font-size:12px}.btn.primary{background:var(--accent);color:#10201f;border-color:var(--accent);font-weight:bold}.btn:hover{filter:brightness(1.12)}
+.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+.hero{padding:28px;border:1px solid #35515b;background:linear-gradient(115deg,#19323a,#182434 60%,#222c3c);border-radius:18px;position:relative;overflow:hidden;box-shadow:var(--shadow)}.hero:after{content:"H";position:absolute;left:28px;top:-50px;font-size:220px;color:#ffffff08;font-weight:bold;direction:ltr}.kicker{color:var(--accent);font-size:10px;letter-spacing:2px;direction:ltr;text-align:right}.hero h2{font-size:27px;margin:8px 0}.hero p{color:#b8c8d3;max-width:700px;font-size:13px;margin:0}.hero-bottom{display:flex;align-items:center;gap:10px;margin-top:22px;flex-wrap:wrap}
+h2.section-title{font-size:19px;margin:28px 0 14px}h3{font-size:14px;margin:0 0 10px}.muted{color:var(--muted);font-size:12px}.grid{display:grid;gap:14px}.stats{grid-template-columns:repeat(4,1fr);margin-top:17px}.two{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(3,minmax(0,1fr))}.card{background:linear-gradient(150deg,var(--panel),#121a24);border:1px solid var(--line);border-radius:14px;padding:17px;min-width:0}.stat-num{font-size:26px;font-weight:bold;color:var(--accent);direction:ltr;text-align:right}.stat-label{font-size:11px;color:var(--muted)}.progress{height:7px;background:#293746;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));border-radius:20px;transition:width .3s}
+.pillar{display:flex;gap:12px;align-items:flex-start}.pillar-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:12px;background:#263947;color:var(--accent);font-size:18px;flex-shrink:0}.pillar p{font-size:11px;color:var(--muted);margin:3px 0}
+.checklist{display:grid;gap:9px}.check{display:flex;gap:10px;align-items:flex-start;padding:10px;background:#ffffff04;border:1px solid #263442;border-radius:10px;font-size:12px}.check input{accent-color:var(--accent);margin-top:5px;width:16px;height:16px}.check small{display:block;color:var(--muted);font-size:10px}.tag{display:inline-block;border:1px solid #36534f;background:#1a3736;color:var(--accent);padding:2px 8px;border-radius:20px;font-size:10px;margin:2px}
+.field{display:grid;gap:5px;margin:10px 0}.field label{font-size:11px;color:var(--muted)}.field input,.field textarea,.field select{background:#0e151d;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:10px;width:100%;outline:none}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field textarea:focus{border-color:var(--accent)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}.day{padding:12px 7px;text-align:center;border:1px solid var(--line);border-radius:10px;background:#ffffff04}.day b{display:block;font-size:12px}.day span{font-size:10px;color:var(--muted)}
+.timeline{border-right:2px solid #35505c;padding-right:18px;margin-right:8px}.phase{position:relative;margin:0 0 20px}.phase:before{content:"";position:absolute;right:-25px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #70d6c322}.phase h3{color:var(--accent)}
+.table{width:100%;border-collapse:collapse;font-size:11px}.table td,.table th{padding:10px;border-bottom:1px solid var(--line);text-align:right}.table th{color:var(--accent);font-weight:normal}
+.notice{padding:12px 14px;border-right:3px solid var(--gold);background:#e6c27a10;color:#d9c99f;border-radius:8px;font-size:11px;margin:12px 0}
+.footer{margin:35px 0 10px;text-align:center;color:#718394;font-size:10px}
+@media(max-width:900px){.app{grid-template-columns:1fr}aside{height:auto;position:relative;padding:12px;border-left:0;border-bottom:1px solid var(--line)}.brand{padding:5px 8px 12px;margin-bottom:8px}.brand h1{font-size:18px}.nav{display:flex;overflow-x:auto;gap:5px}.nav-label,.side-note{display:none}.nav button{white-space:nowrap;width:auto;padding:8px 11px}.nav button .ico{display:none}main{padding:17px}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.two,.three{grid-template-columns:1fr}.week{grid-template-columns:repeat(4,1fr)}.hero{padding:20px}.hero h2{font-size:22px}.topbar{align-items:flex-start;flex-direction:column}.top-actions{width:100%;flex-wrap:wrap}.top-actions .btn{flex:1}}
+
+.character-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:18px 0}
+.character-card{overflow:hidden;padding:0;background:linear-gradient(160deg,#192532,#101821);border:1px solid #304252;border-radius:16px}
+.character-photo{height:245px;background:linear-gradient(135deg,#20394a,#17202d);overflow:hidden}
+.character-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.character-copy{padding:15px}.character-copy h3{font-size:16px;margin:0 0 5px}
+.character-copy p{font-size:11px;color:var(--muted);margin:0 0 10px}
+.photo-credit{font-size:9px;color:#8195a5;line-height:1.6}
+.install-strip{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0;padding:12px 15px;border:1px solid #35534f;border-radius:12px;background:#18302e}
+.install-strip p{margin:0;color:#c5d9d4;font-size:11px}
+@media(max-width:850px){.character-grid{grid-template-columns:1fr}.character-photo{height:290px}}
+
+</style>
+</head>
+<body>
+<div class="app">
+<aside>
+ <div class="brand"><div class="eyebrow">PERSONAL EVOLUTION SYSTEM</div><h1>THE HIGHER SELF</h1><p>ساخت نسخه آگاه‌تر، توانمندتر و کامل‌تر خودت</p></div>
+ <div class="nav-label">مرکز فرماندهی</div>
+ <nav class="nav">
+  <button class="active" data-page="dashboard"><span class="ico">⌂</span>داشبورد</button>
+  <button data-page="daily"><span class="ico">◷</span>برنامه روزانه</button>
+  <button data-page="roadmap"><span class="ico">⌁</span>نقشه راه ۱۲ ماهه</button>
+  <button data-page="pillars"><span class="ico">✧</span>شش ستون شخصیت</button>
+  <button data-page="biomed"><span class="ico">⚙</span>مسیر مهندسی پزشکی</button>
+  <button data-page="skills"><span class="ico">◎</span>مهارت‌ها و تمرین‌ها</button>
+  <button data-page="projects"><span class="ico">⬡</span>آزمایشگاه پروژه‌ها</button>
+  <button data-page="journal"><span class="ico">✎</span>ژورنال و بازتاب</button>
+  <button data-page="progress"><span class="ico">▥</span>پیشرفت و ارزیابی</button>
+  <button data-page="library"><span class="ico">▤</span>کتابخانه یادگیری</button>
+  <button data-page="principles"><span class="ico">◇</span>اصول و هویت</button>
+ </nav>
+ <div class="side-note"><b>اصل بنیادین</b>قرار نیست شخصیت یک نابغه داستانی را تقلید کنی؛ قرار است توانایی‌های واقعی و قابل‌اندازه‌گیری خودت را بسازی.</div>
+</aside>
+<main>
+ <div class="topbar"><div><div class="date" id="today"></div><div style="font-size:13px;font-weight:bold">فضای رشد شخصی تو</div></div><div class="top-actions"><button class="btn" onclick="exportData()">خروجی پشتیبان</button><button class="btn" onclick="document.getElementById('importFile').click()">بازیابی اطلاعات</button><input id="importFile" type="file" accept=".json" hidden onchange="importData(event)"></div></div>
+
+ <section class="page active" id="dashboard">
+  <div class="hero"><div class="kicker">YOUR NEXT VERSION STARTS HERE</div><h2>نسخه بالاتر خودت را طراحی کن.</h2><p>یک سیستم رشد چندبعدی برای تقویت ذهن، علم، مهندسی، خلاقیت، ارتباطات، رهبری و کیفیت زندگی. از یک ساعت تمرین روزانه شروع می‌کنیم؛ با استمرار، خروجی واقعی می‌سازیم.</p><div class="hero-bottom"><span class="tag">Sherlock · Observation</span><span class="tag">Tony Stark · Invention</span><span class="tag">Peter Parker · Humanity</span><span class="tag">Biomedical Engineering · Biomechanics</span></div></div>
+  <div class="grid stats">
+   <div class="card"><div class="stat-num" id="streak">۰</div><div class="stat-label">روزهای ثبت‌شده</div></div>
+   <div class="card"><div class="stat-num" id="doneTasks">۰</div><div class="stat-label">تمرین‌های تکمیل‌شده</div></div>
+   <div class="card"><div class="stat-num" id="totalMinutes">۰</div><div class="stat-label">دقیقه تمرین ثبت‌شده</div></div>
+   <div class="card"><div class="stat-num" id="overall">۰٪</div><div class="stat-label">تکمیل برنامه امروز</div></div>
+  </div>
+  <h2 class="section-title">ماموریت امروز</h2>
+  <div class="grid two">
+   <div class="card"><h3>۶۰ دقیقه سرمایه‌گذاری روی خودت</h3><div id="dashTasks" class="checklist"></div><div class="progress"><span id="todayBar" style="width:0%"></span></div><div class="muted" id="todayCount">۰ از ۶ فعالیت</div><button class="btn primary" style="margin-top:12px" onclick="showPage('daily')">رفتن به برنامه روزانه</button></div>
+   <div class="card"><h3>تمرکزهای اصلی این دوره</h3><div class="pillar"><div class="pillar-icon">◉</div><div><b>تمرکز و انضباط</b><p>ساختن توان شروع، ادامه دادن و تمام کردن.</p></div></div><div class="pillar"><div class="pillar-icon">⌕</div><div><b>مشاهده و تفکر دقیق</b><p>جدا کردن واقعیت از برداشت و نتیجه‌گیری عجولانه.</p></div></div><div class="pillar"><div class="pillar-icon">⚙</div><div><b>دانش مهندسی و علمی</b><p>تقویت بنیان‌های بیومکانیک و توان حل مسئله مهندسی.</p></div></div><div class="pillar"><div class="pillar-icon">♡</div><div><b>اعتمادبه‌نفس و ارتباط</b><p>اعتمادبه‌نفس مبتنی بر شایستگی، همدلی و تمرین.</p></div></div></div>
+  </div>
+  <h2 class="section-title">مسیر رشد در یک نگاه</h2>
+  <div class="grid three">
+   <div class="card"><span class="tag">ماه ۱ تا ۳</span><h3>پایه‌سازی</h3><p class="muted">تمرکز، عادت، منطق، مشاهده، یادگیری مؤثر و نظم.</p></div>
+   <div class="card"><span class="tag">ماه ۴ تا ۶</span><h3>توسعه ذهن و علم</h3><p class="muted">ریاضی، آمار، احتمال، علوم پایه، روان‌شناسی شناختی.</p></div>
+   <div class="card"><span class="tag">ماه ۷ تا ۹</span><h3>ساختن و مهندسی</h3><p class="muted">برنامه‌نویسی، طراحی، شبیه‌سازی، فناوری و اتوماسیون.</p></div>
+  </div>
+ </section>
+
+ <section class="page" id="daily">
+  <div class="kicker">DAILY OPERATING SYSTEM</div><h2 class="section-title" style="margin-top:5px">برنامه روزانه | ۶۰ دقیقه</h2><p class="muted">هدف پیشنهادی: ۵ تا ۶ روز در هفته. فعالیت‌ها را پس از انجام علامت بزن؛ وضعیت در همین مرورگر ذخیره می‌شود.</p>
+  <div class="grid two"><div class="card"><h3>چک‌لیست روزانه</h3><div id="dailyTasks" class="checklist"></div><div class="progress"><span id="dailyBar" style="width:0%"></span></div><div class="muted" id="dailyCount"></div><div class="field"><label>دقایق تمرین واقعی امروز</label><input id="minutesInput" type="number" min="0" max="600" placeholder="مثلاً ۶۰"></div><button class="btn primary" onclick="saveMinutes()">ثبت زمان امروز</button></div>
+  <div class="card"><h3>نسخه اضطراری روزهای شلوغ | ۱۵ دقیقه</h3><div class="checklist"><label class="check"><input type="checkbox" class="emergency"><span>۵ دقیقه تمرکز و تنفس آگاهانه<small>فقط روی یک کار بمان؛ حواس‌پرتی را یادداشت کن.</small></span></label><label class="check"><input type="checkbox" class="emergency"><span>۵ دقیقه یادگیری فعال<small>یک مفهوم را بخوان و بدون نگاه کردن توضیح بده.</small></span></label><label class="check"><input type="checkbox" class="emergency"><span>۵ دقیقه مرور و برنامه فردا<small>یک دستاورد و یک مانع را ثبت کن.</small></span></label></div><div class="notice">این نسخه برای حفظ استمرار است؛ جایگزین دائمی برنامه کامل نیست.</div></div></div>
+  <h2 class="section-title">الگوی پیشنهادی هر جلسه</h2><div class="grid three">
+   <div class="card"><h3>۱۰ دقیقه</h3><p class="muted">تمرکز و کنترل توجه</p></div><div class="card"><h3>۱۰ دقیقه</h3><p class="muted">مشاهده، تحلیل و استنتاج</p></div><div class="card"><h3>۱۵ دقیقه</h3><p class="muted">یادگیری علمی یا مهندسی</p></div><div class="card"><h3>۱۰ دقیقه</h3><p class="muted">ارتباطات و هوش اجتماعی</p></div><div class="card"><h3>۱۰ دقیقه</h3><p class="muted">حل مسئله یا ساخت خروجی</p></div><div class="card"><h3>۵ دقیقه</h3><p class="muted">مرور، ثبت و برنامه‌ریزی</p></div>
+  </div>
+  <h2 class="section-title">ریتم هفتگی</h2><div class="week"><div class="day"><b>شنبه</b><span>شرلوک<br>مشاهده و منطق</span></div><div class="day"><b>یکشنبه</b><span>دانشمند<br>ریاضی و علوم</span></div><div class="day"><b>دوشنبه</b><span>مخترع<br>فناوری و ساخت</span></div><div class="day"><b>سه‌شنبه</b><span>پیتر پارکر<br>روابط و همدلی</span></div><div class="day"><b>چهارشنبه</b><span>استراتژی<br>اقتصاد و تصمیم</span></div><div class="day"><b>پنجشنبه</b><span>یکپارچه‌سازی<br>پروژه عملی</span></div><div class="day"><b>جمعه</b><span>بازیابی<br>ارزیابی و استراحت</span></div></div>
+ </section>
+
+ <section class="page" id="roadmap">
+  <div class="kicker">12-MONTH DEVELOPMENT MAP</div><h2 class="section-title" style="margin-top:5px">نقشه راه ۱۲ ماهه</h2><p class="muted">نقشه راه قابل تنظیم است؛ سرعت یادگیری و عمق هر مرحله بر اساس ارزیابی واقعی تو تغییر می‌کند.</p>
+  <div class="card timeline">
+   <div class="phase"><h3>ماه ۱ تا ۳ | پایه‌سازی ذهن و عادت</h3><p class="muted">تمرکز و کنترل توجه، انضباط، مدیریت حواس‌پرتی، منطق، تفکر انتقادی، حافظه، روش یادگیری، مشاهده و ثبت شواهد.</p><span class="tag">خروجی: روتین پایدار + دفتر مشاهده</span></div>
+   <div class="phase"><h3>ماه ۴ تا ۶ | قدرت تحلیل و بنیان علمی</h3><p class="muted">ریاضی کاربردی، جبر، نسبت و درصد، احتمال، آمار، استدلال احتمالاتی، روش علمی، روان‌شناسی شناختی و مبانی مکانیک و زیست‌شناسی مرتبط.</p><span class="tag">خروجی: حل مسئله و گزارش علمی کوتاه</span></div>
+   <div class="phase"><h3>ماه ۷ تا ۹ | مهندسی، فناوری و ساختن</h3><p class="muted">برنامه‌نویسی، الگوریتم، تحلیل داده، ابزارهای محاسباتی، طراحی مهندسی، مدل‌سازی و شبیه‌سازی، هوش مصنوعی و اتوماسیون در حد کاربردی.</p><span class="tag">خروجی: پروژه مهندسی کوچک و مستند</span></div>
+   <div class="phase"><h3>ماه ۱۰ تا ۱۲ | یکپارچه‌سازی و اثرگذاری</h3><p class="muted">سخنوری، مذاکره، نوشتن، رهبری، استراتژی، تصمیم‌گیری، مدیریت ریسک، اخلاق حرفه‌ای و اجرای پروژه نهایی چندرشته‌ای.</p><span class="tag">خروجی: پروژه نهایی + ارائه حرفه‌ای</span></div>
+  </div>
+  <div class="notice">این برنامه تضمین تبدیل شدن به نابغه داستانی نیست؛ هدف، ساخت مهارت‌های واقعی، قابل سنجش و قابل انتقال است.</div>
+ </section>
+
+ <section class="page" id="pillars">
+  <div class="kicker">THE SIX PILLARS</div><h2 class="section-title" style="margin-top:5px">شش ستون شخصیت عملکردی</h2>
+  <div class="install-strip"><p>سه الگوی الهام‌بخش؛ مهارت‌های واقعی آن‌ها را تمرین کن، نه تقلید کامل از شخصیت‌های داستانی.</p><button class="btn primary" id="installBtn" hidden>نصب روی صفحه گوشی</button></div>
+  <div class="character-grid">
+   <article class="character-card">
+    <div class="character-photo"><img loading="lazy" alt="شرلوک هولمز با بازی بندیکت کامبربچ در سریال Sherlock" src="https://commons.wikimedia.org/wiki/Special:FilePath/Benedict%20Cumberbatch%20filming%20Sherlock.jpg"></div>
+    <div class="character-copy"><span class="tag">مشاهده و استنتاج</span><h3>Sherlock Holmes</h3><p>دقت در جزئیات، تشخیص الگو، تفکیک مشاهده از تفسیر و نتیجه‌گیری مبتنی بر شواهد.</p><div class="photo-credit">تصویر: Fat Les / Wikimedia Commons · <a href="https://commons.wikimedia.org/wiki/File:Benedict_Cumberbatch_filming_Sherlock.jpg" target="_blank" rel="noopener">منبع و مجوز تصویر</a></div></div>
+   </article>
+   <article class="character-card">
+    <div class="character-photo"><img loading="lazy" alt="تونی استارک با بازی رابرت داونی جونیور" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tony%20Stark%20-%20Robert%20Downey%20Jr.jpg"></div>
+    <div class="character-copy"><span class="tag">مهندسی و اختراع</span><h3>Tony Stark</h3><p>خلاقیت فنی، حل مسئله، نمونه‌سازی، پیوند علم با فناوری و تبدیل ایده به محصول.</p><div class="photo-credit">تصویر: Justin Brown / Wikimedia Commons · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Tony_Stark_-_Robert_Downey_Jr.jpg" target="_blank" rel="noopener">منبع و مجوز تصویر</a></div></div>
+   </article>
+   <article class="character-card">
+    <div class="character-photo"><img loading="lazy" alt="پیتر پارکر با بازی تام هالند در لباس مرد عنکبوتی" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tom%20Holland%20spider-man.jpg"></div>
+    <div class="character-copy"><span class="tag">دانش و انسانیت</span><h3>Peter Parker</h3><p>کنجکاوی علمی، یادگیری سریع، سازگاری، شوخ‌طبعی، همدلی و مسئولیت‌پذیری.</p><div class="photo-credit">تصویر: Drpepper222 / Wikimedia Commons · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Tom_Holland_spider-man.jpg" target="_blank" rel="noopener">منبع و مجوز تصویر</a></div></div>
+   </article>
+  </div>
+<div class="grid two">
+   <div class="card"><div class="pillar"><div class="pillar-icon">⌕</div><div><h3>۱. The Observer | مشاهده‌گر</h3><p>الهام از شرلوک: مشاهده دقیق، تشخیص الگو، تفکیک واقعیت از فرضیه، استنتاج و تفکر انتقادی.</p><span class="tag">تمرین: دفترچه مشاهدات</span></div></div></div>
+   <div class="card"><div class="pillar"><div class="pillar-icon">⚙</div><div><h3>۲. The Inventor | مخترع</h3><p>الهام از تونی: خلاقیت، مهندسی، فناوری، طراحی راه‌حل، نمونه‌سازی و تبدیل ایده به محصول.</p><span class="tag">تمرین: ساخت یک راه‌حل</span></div></div></div>
+   <div class="card"><div class="pillar"><div class="pillar-icon">⚗</div><div><h3>۳. The Scientist | دانشمند</h3><p>کنجکاوی، روش علمی، ریاضی، علوم پایه، آزمایش، تحلیل داده و یادگیری مبتنی بر شواهد.</p><span class="tag">تمرین: فرضیه و آزمایش</span></div></div></div>
+   <div class="card"><div class="pillar"><div class="pillar-icon">♡</div><div><h3>۴. The Human | انسان‌گرا</h3><p>الهام از پیتر: همدلی، اخلاق، شوخ‌طبعی، مسئولیت‌پذیری، انعطاف‌پذیری و روابط سالم.</p><span class="tag">تمرین: گوش دادن فعال</span></div></div></div>
+   <div class="card"><div class="pillar"><div class="pillar-icon">♜</div><div><h3>۵. The Leader | رهبر</h3><p>اعتمادبه‌نفس مبتنی بر شایستگی، ارتباط روشن، مذاکره، تصمیم‌گیری، مدیریت و پاسخ‌گویی.</p><span class="tag">تمرین: بیان شفاف نظر</span></div></div></div>
+   <div class="card"><div class="pillar"><div class="pillar-icon">◇</div><div><h3>۶. The Strategist | استراتژیست</h3><p>تفکر بلندمدت، پیش‌بینی سناریوها، اولویت‌بندی، مدیریت ریسک و ارزیابی پیامدها.</p><span class="tag">تمرین: پیش‌مرگ پروژه</span></div></div></div>
+  </div>
+ </section>
+
+ <section class="page" id="biomed">
+  <div class="kicker">BIOMEDICAL ENGINEERING / BIOMECHANICS</div><h2 class="section-title" style="margin-top:5px">مسیر تخصصی مهندسی پزشکی – بیومکانیک</h2>
+  <div class="hero"><h2>مهندسِ بدن و حرکت</h2><p>این بخش مسیر علمی و حرفه‌ای مستقل توست: فهم سیستم‌های زیستی، تحلیل حرکت و نیرو، طراحی ابزار و سامانه‌های پزشکی و تبدیل دانش مهندسی به راه‌حل‌های ایمن و مفید.</p></div>
+  <h2 class="section-title">نقشه دانش تخصصی</h2><div class="grid two">
+   <div class="card"><h3>۱. بنیان‌های زیستی</h3><p class="muted">آناتومی، فیزیولوژی، زیست‌شناسی سلولی، بافت‌شناسی، سیستم اسکلتی‌عضلانی و مبانی نوروفیزیولوژی.</p></div>
+   <div class="card"><h3>۲. مکانیک و بیومکانیک</h3><p class="muted">استاتیک، دینامیک، مقاومت مصالح، مکانیک محیط‌های پیوسته، خواص مکانیکی بافت، حرکت‌شناسی و سینتیک.</p></div>
+   <div class="card"><h3>۳. ریاضیات و محاسبات</h3><p class="muted">حسابان، معادلات دیفرانسیل، جبر خطی، آمار، روش‌های عددی، برنامه‌نویسی و تحلیل داده.</p></div>
+   <div class="card"><h3>۴. ابزار و اندازه‌گیری</h3><p class="muted">سنسورها، ابزار دقیق پزشکی، سیگنال‌های زیستی، پردازش سیگنال، تصویربرداری و اصول اعتبارسنجی اندازه‌گیری.</p></div>
+   <div class="card"><h3>۵. طراحی و شبیه‌سازی</h3><p class="muted">CAD، مدل‌سازی سه‌بعدی، تحلیل اجزای محدود (FEA)، شبیه‌سازی حرکت، طراحی ایمپلنت و ارگونومی.</p></div>
+   <div class="card"><h3>۶. کاربردهای بالینی و صنعتی</h3><p class="muted">پروتز و ارتز، توان‌بخشی، مهندسی بافت، تجهیزات پزشکی، طراحی انسان‌محور، ایمنی و استانداردها.</p></div>
+  </div>
+  <h2 class="section-title">مسیر پروژه‌های بیومکانیک</h2><div class="grid three">
+   <div class="card"><span class="tag">مقدماتی</span><h3>تحلیل حرکت مفصل</h3><p class="muted">انتخاب یک حرکت، شناسایی مفاصل و صفحات حرکتی، رسم نمودار ساده و شرح نیروهای اصلی.</p></div>
+   <div class="card"><span class="tag">میانی</span><h3>مدل مکانیکی اندام</h3><p class="muted">ساخت مدل ساده اهرمی برای یک اندام و بررسی اثر تغییر طول بازوها و نیروها.</p></div>
+   <div class="card"><span class="tag">پیشرفته</span><h3>پروژه طراحی و شبیه‌سازی</h3><p class="muted">تعریف نیاز، طراحی مفهومی، مدل CAD، تحلیل، بررسی محدودیت‌ها و مستندسازی.</p></div>
+  </div>
+  <div class="notice">برای هر پروژه پزشکی یا زیستی، ایمنی، اعتبار علمی، اخلاق پژوهش و محدودیت‌های مدل را جدی بگیر. مدل آموزشی جایگزین ارزیابی بالینی یا تأییدیه مهندسی نیست.</div>
+  <h2 class="section-title">چک‌لیست رشد تخصصی</h2><div id="bioTasks" class="checklist"></div>
+ </section>
+
+ <section class="page" id="skills">
+  <div class="kicker">SKILL DEVELOPMENT</div><h2 class="section-title" style="margin-top:5px">مهارت‌ها و تمرین‌های هدفمند</h2>
+  <div class="grid two">
+   <div class="card"><h3>ذهن و شناخت</h3><div class="checklist" id="mindTasks"></div></div>
+   <div class="card"><h3>ارتباطات و حضور اجتماعی</h3><div class="checklist" id="socialTasks"></div></div>
+   <div class="card"><h3>تفکر علمی و تحلیلی</h3><div class="checklist" id="scienceTasks"></div></div>
+   <div class="card"><h3>خلاقیت و حل مسئله</h3><div class="checklist" id="creativeTasks"></div></div>
+  </div>
+  <h2 class="section-title">الگوی تمرین شرلوکی: مشاهده ≠ تفسیر</h2><div class="card"><p class="muted">یک موقعیت ساده را انتخاب کن. ابتدا فقط داده‌های قابل مشاهده را ثبت کن؛ سپس برداشت‌ها و فرضیه‌ها را جدا بنویس. برای هر فرضیه، شواهد موافق و مخالف پیدا کن.</p><div class="field"><label>مشاهده‌های عینی (چه چیزی واقعاً دیدم/شنیدم؟)</label><textarea id="obsFact" placeholder="مثلاً: همکارم در جلسه سه بار به ساعت نگاه کرد..."></textarea></div><div class="field"><label>تفسیرها یا فرضیه‌های احتمالی</label><textarea id="obsGuess" placeholder="ممکن است عجله داشته باشد؛ شاید جلسه دیگری دارد..."></textarea></div><div class="field"><label>چه اطلاعاتی برای نتیجه‌گیری لازم دارم؟</label><textarea id="obsEvidence" placeholder="چه چیزی می‌تواند فرضیه‌ها را تأیید یا رد کند؟"></textarea></div><button class="btn primary" onclick="saveObservation()">ذخیره تمرین مشاهده</button></div>
+ </section>
+
+ <section class="page" id="projects">
+  <div class="kicker">BUILD / TEST / LEARN</div><h2 class="section-title" style="margin-top:5px">آزمایشگاه پروژه‌ها</h2><p class="muted">دانش وقتی تثبیت می‌شود که به خروجی تبدیل شود. پروژه‌های علمی، مهندسی، نرم‌افزاری، پژوهشی و مدیریتی را اینجا ثبت کن.</p>
+  <div class="grid two"><div class="card"><h3>افزودن پروژه</h3><div class="field"><label>عنوان پروژه</label><input id="projectName" placeholder="مثلاً تحلیل بیومکانیکی راه رفتن"></div><div class="field"><label>حوزه</label><select id="projectArea"><option>بیومکانیک</option><option>مهندسی پزشکی</option><option>برنامه‌نویسی و فناوری</option><option>پژوهش و علوم</option><option>مدیریت و کسب‌وکار</option><option>رشد فردی</option></select></div><div class="field"><label>خروجی قابل تحویل</label><textarea id="projectOutput" placeholder="در پایان دقیقاً چه چیزی باید ساخته یا ارائه شود؟"></textarea></div><button class="btn primary" onclick="addProject()">افزودن به آزمایشگاه</button></div><div class="card"><h3>چرخه اجرای پروژه</h3><div class="checklist"><label class="check"><input type="checkbox"><span>تعریف مسئله و نیاز واقعی</span></label><label class="check"><input type="checkbox"><span>پژوهش و بررسی منابع معتبر</span></label><label class="check"><input type="checkbox"><span>طراحی راه‌حل و معیار موفقیت</span></label><label class="check"><input type="checkbox"><span>ساخت نمونه اولیه یا تحلیل</span></label><label class="check"><input type="checkbox"><span>آزمایش، بازبینی و اصلاح</span></label><label class="check"><input type="checkbox"><span>مستندسازی و ارائه نتیجه</span></label></div></div></div>
+  <h2 class="section-title">پروژه‌های ثبت‌شده</h2><div id="projectList" class="grid two"></div>
+  <div class="notice">پروژه‌های مستر کیوی می‌توانند تمرین واقعی سیستم‌سازی، طراحی نرم‌افزار، مدیریت موجودی، تحلیل داده و عملیات باشند؛ در کنار آن‌ها پروژه‌های دانشگاهی و تخصصی بیومکانیک جایگاه مستقل دارند.</div>
+ </section>
+
+ <section class="page" id="journal">
+  <div class="kicker">REFLECTION / SELF-AWARENESS</div><h2 class="section-title" style="margin-top:5px">ژورنال و بازتاب روزانه</h2><p class="muted">۵ دقیقه آخر روز را به مشاهده عملکرد خودت اختصاص بده؛ بدون قضاوت افراطی و بدون توجیه.</p>
+  <div class="card"><div class="field"><label>امروز چه چیزی یاد گرفتم؟</label><textarea id="jLearn"></textarea></div><div class="field"><label>امروز چه کاری را خوب انجام دادم؟</label><textarea id="jWin"></textarea></div><div class="field"><label>چه چیزی تمرکزم را مختل کرد؟</label><textarea id="jBlock"></textarea></div><div class="field"><label>فردا مهم‌ترین اقدام من چیست؟</label><textarea id="jNext"></textarea></div><button class="btn primary" onclick="saveJournal()">ذخیره یادداشت امروز</button></div>
+  <h2 class="section-title">یادداشت‌های قبلی</h2><div id="journalList" class="grid two"></div>
+ </section>
+
+ <section class="page" id="progress">
+  <div class="kicker">MEASURE WHAT MATTERS</div><h2 class="section-title" style="margin-top:5px">پیشرفت و ارزیابی</h2><p class="muted">این شاخص‌ها ابزار خودسنجی‌اند، نه آزمون استاندارد هوش یا شخصیت. روند چند هفته‌ای مهم‌تر از یک روز خوب یا بد است.</p>
+  <div class="grid two"><div class="card"><h3>شاخص‌های هفتگی</h3><div class="field"><label>روزهای اجرای برنامه (از ۷)</label><input type="number" id="weekDays" min="0" max="7" value="0"></div><div class="field"><label>بیشترین تمرکز پیوسته (دقیقه)</label><input type="number" id="focusMins" min="0" value="0"></div><div class="field"><label>تمرین‌های تحلیلی انجام‌شده</label><input type="number" id="analysisCount" min="0" value="0"></div><div class="field"><label>مکالمات هدفمند یا تمرین اجتماعی</label><input type="number" id="socialCount" min="0" value="0"></div><button class="btn primary" onclick="saveMetrics()">ثبت ارزیابی هفته</button></div><div class="card"><h3>سه پرسش پایان ماه</h3><div class="field"><label>چه کاری را اکنون می‌توانم انجام دهم که ماه قبل نمی‌توانستم؟</label><textarea id="monthA"></textarea></div><div class="field"><label>بزرگ‌ترین مانع من چه بود؟</label><textarea id="monthB"></textarea></div><div class="field"><label>ماه آینده چه تغییری می‌دهم؟</label><textarea id="monthC"></textarea></div><button class="btn primary" onclick="saveMonthly()">ذخیره ارزیابی ماهانه</button></div></div>
+  <h2 class="section-title">سوابق ارزیابی</h2><div id="metricsList" class="grid two"></div>
+ </section>
+
+ <section class="page" id="library">
+  <div class="kicker">LEARNING LIBRARY</div><h2 class="section-title" style="margin-top:5px">کتابخانه یادگیری</h2><p class="muted">منابع را مرحله‌ای جلو ببر. قرار نیست همه را هم‌زمان بخوانی یا فقط مصرف‌کننده محتوا باشی.</p>
+  <div class="grid two">
+   <div class="card"><span class="tag">عادت و انضباط</span><h3>Atomic Habits — James Clear</h3><p class="muted">ساخت عادت‌های کوچک، طراحی محیط و استمرار. پیشنهاد شروع.</p></div>
+   <div class="card"><span class="tag">یادگیری</span><h3>Make It Stick</h3><p class="muted">یادگیری ماندگار، بازیابی فعال و تمرین فاصله‌دار.</p></div>
+   <div class="card"><span class="tag">تفکر انتقادی</span><h3>The Scout Mindset — Julia Galef</h3><p class="muted">دیدن واقعیت بدون اسیر شدن در دفاع از باورهای قبلی.</p></div>
+   <div class="card"><span class="tag">حل مسئله</span><h3>How to Solve It — George Pólya</h3><p class="muted">روش نظام‌مند برای حل مسئله‌های ریاضی و تحلیلی.</p></div>
+   <div class="card"><span class="tag">روان‌شناسی شناختی</span><h3>Thinking, Fast and Slow — Daniel Kahneman</h3><p class="muted">شناخت سوگیری‌ها و محدودیت‌های قضاوت انسانی.</p></div>
+   <div class="card"><span class="tag">ارتباطات</span><h3>How to Win Friends and Influence People</h3><p class="muted">اصول کلاسیک تعامل، احترام و ارتباط مؤثر.</p></div>
+   <div class="card"><span class="tag">پیش‌بینی و استراتژی</span><h3>Superforecasting — Tetlock & Gardner</h3><p class="muted">تفکر احتمالاتی، کالیبره کردن قضاوت و پیش‌بینی.</p></div>
+   <div class="card"><span class="tag">طراحی</span><h3>The Design of Everyday Things — Don Norman</h3><p class="muted">طراحی انسان‌محور و فهم تعامل انسان با ابزارها.</p></div>
+  </div>
+  <h2 class="section-title">منابع آنلاین پیشنهادی</h2><div class="grid two"><div class="card"><h3>Khan Academy</h3><p class="muted">ریاضی، آمار، علوم پایه و مبانی.</p><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">ورود به وب‌سایت ↗</a></div><div class="card"><h3>MIT OpenCourseWare</h3><p class="muted">دروس دانشگاهی مهندسی و علوم.</p><a href="https://ocw.mit.edu/" target="_blank" rel="noopener">ورود به وب‌سایت ↗</a></div><div class="card"><h3>freeCodeCamp</h3><p class="muted">برنامه‌نویسی و مهارت‌های توسعه نرم‌افزار.</p><a href="https://www.freecodecamp.org/" target="_blank" rel="noopener">ورود به وب‌سایت ↗</a></div><div class="card"><h3>Crash Course</h3><p class="muted">مجموعه‌های آموزشی مقدماتی در علوم و علوم انسانی.</p><a href="https://thecrashcourse.com/" target="_blank" rel="noopener">ورود به وب‌سایت ↗</a></div></div>
+  <div class="notice">برای مسیر بیومکانیک، منابع درسی دانشگاهی، مقالات مروری معتبر و مستندات نرم‌افزارهای تخصصی را بر اساس درس و پروژه انتخاب کن؛ این کتابخانه در نسخه‌های بعدی می‌تواند به فهرست منابع اختصاصی دروس تو تبدیل شود.</div>
+ </section>
+
+ <section class="page" id="principles">
+  <div class="kicker">IDENTITY / PRINCIPLES</div><h2 class="section-title" style="margin-top:5px">اصول و هویت THE HIGHER SELF</h2>
+  <div class="grid two">
+   <div class="card"><h3>۱. استمرار مهم‌تر از شدت</h3><p class="muted">یک ساعت تمرین واقعی در بیشتر روزها، بهتر از برنامه سنگین و ناپایدار است.</p></div>
+   <div class="card"><h3>۲. دانش باید به عمل برسد</h3><p class="muted">هر موضوع را با مسئله، تمرین، توضیح یا پروژه تثبیت کن.</p></div>
+   <div class="card"><h3>۳. اشتباه، داده است</h3><p class="muted">اشتباه را ثبت کن، علت را پیدا کن و روش را اصلاح کن.</p></div>
+   <div class="card"><h3>۴. اعتمادبه‌نفس از شواهد می‌آید</h3><p class="muted">به قول‌های کوچک خودت عمل کن و شایستگی واقعی بساز.</p></div>
+   <div class="card"><h3>۵. منتقد باورهای خودت باش</h3><p class="muted">برای هر ادعا شواهد مخالف را هم جست‌وجو کن.</p></div>
+   <div class="card"><h3>۶. اخلاق بخشی از هوش است</h3><p class="muted">توانایی بدون مسئولیت‌پذیری، همدلی و فروتنی کامل نیست.</p></div>
+   <div class="card"><h3>۷. بدن، زیرساخت ذهن است</h3><p class="muted">خواب، تحرک، تغذیه و بازیابی را بخشی از سیستم عملکرد بدان.</p></div>
+   <div class="card"><h3>۸. رقابت اصلی با گذشته خودت است</h3><p class="muted">هدف، بهتر شدن و مفیدتر شدن است؛ نه برتر بودن از دیگران.</p></div>
+  </div>
+  <h2 class="section-title">تعهد شخصی</h2><div class="card"><p>من قرار نیست در یک شب تغییر کنم. من با کنجکاوی، انضباط، صداقت علمی، شجاعت تجربه کردن و احترام به انسان‌ها، توانایی‌های خودم را می‌سازم.</p><div class="field"><label>تعهد یا جمله شخصی خودت</label><textarea id="commitment" placeholder="تعهدی که می‌خواهی هر روز به آن برگردی..."></textarea></div><button class="btn primary" onclick="saveCommitment()">ذخیره تعهد</button></div>
+ </section>
+ <div class="footer">THE HIGHER SELF · BUILD WITH CURIOSITY. THINK WITH CLARITY. ACT WITH PURPOSE.</div>
+</main>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const todayKey=()=>new Date().toLocaleDateString('en-CA');
+const fa=n=>new Intl.NumberFormat('fa-IR').format(n);
+const defaultTasks=[
+ ['تمرکز و کنترل توجه','۱۰ دقیقه کار بدون وقفه؛ عوامل حواس‌پرتی را ثبت کن.'],
+ ['مشاهده و استنتاج','۱۰ دقیقه؛ واقعیت را از تفسیر جدا کن.'],
+ ['یادگیری علمی / مهندسی','۱۵ دقیقه یادگیری فعال و یادآوری بدون نگاه کردن.'],
+ ['ارتباطات و هوش اجتماعی','۱۰ دقیقه گوش دادن فعال یا تمرین بیان روشن.'],
+ ['حل مسئله / ساختن','۱۰ دقیقه حل یک مسئله یا پیشبرد یک خروجی.'],
+ ['مرور و ثبت عملکرد','۵ دقیقه ثبت دستاورد، مانع و گام بعدی.']
+];
+const bioItems=['مرور یک مفهوم آناتومی یا فیزیولوژی','حل یک مسئله مکانیک یا ریاضی','مطالعه یک مفهوم بیومکانیک و نوشتن خلاصه','تمرین ابزار محاسباتی یا برنامه‌نویسی','ثبت ایده یک پروژه مهندسی پزشکی'];
+const skillSets={
+ mind:['تمرین تمرکز تک‌وظیفه‌ای','بازیابی فعال یک مطلب از حافظه','خلاصه‌سازی یک مفهوم با زبان خودم','ثبت یک سوگیری یا خطای فکری'],
+ social:['گوش دادن بدون قطع کردن صحبت','شروع یک مکالمه کوتاه و محترمانه','بیان نظر مخالف بدون حمله شخصی','تمرین معرفی خود در یک دقیقه'],
+ science:['نوشتن یک سؤال قابل‌آزمایش','ساخت فرضیه و مشخص کردن شواهد','بررسی منبع و اعتبار ادعا','توضیح یک مفهوم علمی بدون نگاه به متن'],
+ creative:['تعریف دقیق یک مسئله واقعی','نوشتن سه راه‌حل متفاوت','ساخت نمونه اولیه یا طرح اولیه','بازبینی راه‌حل با معیار مشخص']
+};
+let store=JSON.parse(localStorage.getItem('higherSelfData')||'{}');
+function persist(){localStorage.setItem('higherSelfData',JSON.stringify(store));}
+function dayData(){store.days??={};store.days[todayKey()]??={checks:[],minutes:0};return store.days[todayKey()];}
+function renderChecks(target,items,keyPrefix){
+ const el=$(target);if(!el)return;el.innerHTML='';
+ items.forEach((item,i)=>{const label=document.createElement('label');label.className='check';const input=document.createElement('input');input.type='checkbox';input.checked=(store[keyPrefix]||[]).includes(i);input.addEventListener('change',()=>{store[keyPrefix]??=[];if(input.checked&&!store[keyPrefix].includes(i))store[keyPrefix].push(i);else store[keyPrefix]=store[keyPrefix].filter(x=>x!==i);persist();});const span=document.createElement('span');span.textContent=item;label.append(input,span);el.append(label);});
+}
+function renderDaily(){
+ const d=dayData();['dashTasks','dailyTasks'].forEach(id=>{const el=$(id);el.innerHTML='';defaultTasks.forEach((t,i)=>{const l=document.createElement('label');l.className='check';const c=document.createElement('input');c.type='checkbox';c.checked=d.checks.includes(i);c.onchange=()=>{if(c.checked&&!d.checks.includes(i))d.checks.push(i);else d.checks=d.checks.filter(x=>x!==i);persist();renderDaily();renderStats();};const s=document.createElement('span');s.innerHTML=`${t[0]}<small>${t[1]}</small>`;l.append(c,s);el.append(l);});});
+ const pct=Math.round(d.checks.length/6*100);['todayBar','dailyBar'].forEach(id=>$(id).style.width=pct+'%');$('todayCount').textContent=`${fa(d.checks.length)} از ۶ فعالیت`;$('dailyCount').textContent=`${fa(d.checks.length)} از ۶ فعالیت تکمیل شده (${fa(pct)}٪)`;$('minutesInput').value=d.minutes||'';
+}
+function renderStats(){const days=store.days||{};const keys=Object.keys(days);$('streak').textContent=fa(keys.filter(k=>days[k].checks?.length).length);$('doneTasks').textContent=fa(keys.reduce((a,k)=>a+(days[k].checks?.length||0),0));$('totalMinutes').textContent=fa(keys.reduce((a,k)=>a+(+days[k].minutes||0),0));$('overall').textContent=fa(Math.round(dayData().checks.length/6*100))+'٪';}
+function saveMinutes(){dayData().minutes=Math.max(0,+$('minutesInput').value||0);persist();renderStats();alert('زمان تمرین ثبت شد.');}
+function saveObservation(){store.observations??=[];store.observations.unshift({date:todayKey(),fact:$('obsFact').value,guess:$('obsGuess').value,evidence:$('obsEvidence').value});persist();alert('تمرین مشاهده ذخیره شد.');}
+function addProject(){const name=$('projectName').value.trim();if(!name){alert('عنوان پروژه را وارد کن.');return;}store.projects??=[];store.projects.unshift({name,area:$('projectArea').value,output:$('projectOutput').value,date:todayKey(),done:false});persist();renderProjects();$('projectName').value='';$('projectOutput').value='';}
+function renderProjects(){const el=$('projectList');el.innerHTML='';(store.projects||[]).forEach((p,i)=>{const c=document.createElement('div');c.className='card';c.innerHTML=`<span class="tag">${p.area}</span><h3></h3><p class="muted"></p><label class="check"><input type="checkbox" ${p.done?'checked':''}> <span>پروژه تکمیل شده</span></label><button class="btn" style="margin-top:9px">حذف</button>`;c.querySelector('h3').textContent=p.name;c.querySelector('p').textContent=p.output||'خروجی هنوز تعریف نشده';c.querySelector('input').onchange=e=>{p.done=e.target.checked;persist();};c.querySelector('button').onclick=()=>{store.projects.splice(i,1);persist();renderProjects();};el.append(c);});if(!el.children.length)el.innerHTML='<div class="card muted">هنوز پروژه‌ای ثبت نشده است.</div>';}
+function saveJournal(){store.journals??=[];store.journals.unshift({date:todayKey(),learn:$('jLearn').value,win:$('jWin').value,block:$('jBlock').value,next:$('jNext').value});persist();renderJournals();alert('یادداشت امروز ذخیره شد.');['jLearn','jWin','jBlock','jNext'].forEach(id=>$(id).value='');}
+function renderJournals(){const el=$('journalList');el.innerHTML='';(store.journals||[]).slice(0,10).forEach(j=>{const c=document.createElement('div');c.className='card';const h=document.createElement('h3');h.textContent=j.date;c.append(h);[['یادگیری',j.learn],['دستاورد',j.win],['مانع',j.block],['گام بعدی',j.next]].forEach(([a,b])=>{if(b){const p=document.createElement('p');p.className='muted';p.textContent=a+': '+b;c.append(p);}});el.append(c);});if(!el.children.length)el.innerHTML='<div class="card muted">هنوز یادداشتی ثبت نشده است.</div>';}
+function saveMetrics(){store.metrics??=[];store.metrics.unshift({date:todayKey(),days:$('weekDays').value,focus:$('focusMins').value,analysis:$('analysisCount').value,social:$('socialCount').value});persist();renderMetrics();alert('ارزیابی هفتگی ثبت شد.');}
+function renderMetrics(){const el=$('metricsList');el.innerHTML='';(store.metrics||[]).slice(0,8).forEach(m=>{const c=document.createElement('div');c.className='card';c.innerHTML=`<h3>${m.date}</h3><p class="muted">روزهای اجرا: ${m.days} · تمرکز: ${m.focus} دقیقه · تحلیل: ${m.analysis} · اجتماعی: ${m.social}</p>`;el.append(c);});if(!el.children.length)el.innerHTML='<div class="card muted">هنوز ارزیابی هفتگی ثبت نشده است.</div>';}
+function saveMonthly(){store.monthly??=[];store.monthly.unshift({date:todayKey(),a:$('monthA').value,b:$('monthB').value,c:$('monthC').value});persist();alert('ارزیابی ماهانه ذخیره شد.');}
+function saveCommitment(){store.commitment=$('commitment').value;persist();alert('تعهد ذخیره شد.');}
+function exportData(){const blob=new Blob([JSON.stringify(store,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='the-higher-self-backup.json';a.click();URL.revokeObjectURL(a.href);}
+function importData(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{store=JSON.parse(r.result);persist();location.reload();}catch{alert('فایل پشتیبان معتبر نیست.');}};r.readAsText(f);}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});}
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+$('today').textContent=new Date().toLocaleDateString('fa-IR',{weekday:'long',year:'numeric',month:'long',day:'numeric'});
+renderDaily();renderStats();renderChecks('bioTasks',bioItems,'bioChecks');
+Object.entries(skillSets).forEach(([k,v])=>renderChecks(({mind:'mindTasks',social:'socialTasks',science:'scienceTasks',creative:'creativeTasks'})[k],v,k+'Checks'));
+renderProjects();renderJournals();renderMetrics();if(store.commitment)$('commitment').value=store.commitment;
+
+// Install prompt and offline app shell. PWA features require HTTPS or localhost.
+let deferredInstallPrompt = null;
+const installBtn = document.getElementById('installBtn');
+window.addEventListener('beforeinstallprompt', event => {
+  event.preventDefault(); deferredInstallPrompt = event;
+  if (installBtn) installBtn.hidden = false;
+});
+if (installBtn) installBtn.addEventListener('click', async () => {
+  if (!deferredInstallPrompt) {
+    alert('نسخه را از نشانی HTTPS در Chrome باز کن و از منوی مرورگر گزینه Install app یا Add to Home screen را بزن.');
+    return;
+  }
+  deferredInstallPrompt.prompt();
+  await deferredInstallPrompt.userChoice;
+  deferredInstallPrompt = null; installBtn.hidden = true;
+});
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));
+}
+
+</script>
+</body></html>
